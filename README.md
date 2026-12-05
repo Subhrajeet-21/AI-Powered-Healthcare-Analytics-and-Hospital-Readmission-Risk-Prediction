@@ -2,9 +2,6 @@
 
 #### An AI-powered healthcare application that predicts 30-day hospital readmission risk using Machine Learning and retrieval-augmented clinical features.
 
-
-<h1 align="center">CareSense – Hospital Readmission Risk Prediction</h1>
-
 <p align="center">
   <img src="https://img.shields.io/badge/Python-3.12-blue?logo=python" />
   <img src="https://img.shields.io/badge/XGBoost-Machine_Learning-orange" />
