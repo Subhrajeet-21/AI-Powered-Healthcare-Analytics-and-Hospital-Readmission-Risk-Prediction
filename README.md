@@ -1,0 +1,2 @@
+# AI-Powered-Healthcare-Analytics-and-Hospital-Readmission-Risk-Prediction
+An end-to-end AI-powered healthcare project focused on analyzing patient health data and predicting hospital readmission risks using Machine Learning. The system aims to support data-driven clinical decision-making through data preprocessing, exploratory data analysis, feature engineering, model training, evaluation, and patient risk prediction.
